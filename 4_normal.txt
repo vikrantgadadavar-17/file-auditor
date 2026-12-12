@@ -1,0 +1,2 @@
+The quick brown fox jumps over the lazy dog.
+Audit every line, word and vowel.
